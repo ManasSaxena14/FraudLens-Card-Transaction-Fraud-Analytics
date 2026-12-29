@@ -8,7 +8,7 @@ import duckdb
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "processed"
-EXPORTS = ["fraud_cube", "merchant_risk", "rule_performance"]
+EXPORTS = ["fraud_cube", "merchant_risk", "behaviour", "rule_performance"]
 
 
 def main() -> None:

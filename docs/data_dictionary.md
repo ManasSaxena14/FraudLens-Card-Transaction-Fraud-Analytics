@@ -18,6 +18,14 @@
 | amount_vs_card_avg | amount / card_avg_before |
 | amount_band, day_part | Groupings used by the dashboard |
 
+## behaviour (dashboard table)
+
+| Field | Meaning |
+|---|---|
+| spend_multiple | Payment as a multiple of the card's earlier average, in bands |
+| txns, fraud_txns | Payments and fraud cases in the band |
+| amount, fraud_amount | Payment value and fraud value in the band |
+
 ## Measures
 
 | Measure | Definition |

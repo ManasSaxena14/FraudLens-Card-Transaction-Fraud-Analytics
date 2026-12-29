@@ -21,7 +21,7 @@ def main() -> None:
     with HyperProcess(telemetry=Telemetry.DO_NOT_SEND_USAGE_DATA_TO_TABLEAU) as hyper:
         with Connection(hyper.endpoint, TARGET, CreateMode.CREATE_AND_REPLACE) as target:
             target.catalog.create_schema(SchemaName("Extract"))
-            for table in ["fraud_cube", "merchant_risk", "rule_performance"]:
+            for table in ["fraud_cube", "merchant_risk", "behaviour", "rule_performance"]:
                 schema = source.execute(f"describe {table}").fetchall()
                 casts = ", ".join(f'"{c}"::bigint as "{c}"' if t == "HUGEINT" else f'"{c}"'
                                   for c, t, *_ in schema)
